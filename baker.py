@@ -11,7 +11,7 @@ def BakeTokens(source):
         if source[i].isdigit():
             numberBuffer += source[i]
             if i + 1 == len(source):
-                BakedToken.append({"type": "number", "value": numberBuffer})
+                BakedToken.append({"type": "number", "value": float(numberBuffer)})
                 numberBuffer = ""
 
         elif (
@@ -35,7 +35,7 @@ def BakeTokens(source):
 
         else:
             if len(numberBuffer) > 0:
-                BakedToken.append({"type": "number", "value": numberBuffer})
+                BakedToken.append({"type": "number", "value": float(numberBuffer)})
                 numberBuffer = ""
 
     return BakedToken

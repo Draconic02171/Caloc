@@ -65,6 +65,7 @@ def ToPostFix(BakedToken):
                 if Operand[i]["value"] > BakedToken[0]["value"]:
                     Out.append(Operand.pop(i))
                 Operand.append(BakedToken.pop(0))
+                break
 
         elif BakedToken[0]["type"] == "number":
             Out.append(BakedToken.pop(0))
