@@ -1,2 +1,13 @@
+```ini
+""
+   ░██████             ░██                       
+  ░██   ░██            ░██                       
+ ░██         ░██████   ░██  ░███████   ░███████  
+ ░██              ░██  ░██ ░██    ░██ ░██    ░██ 
+ ░██         ░███████  ░██ ░██    ░██ ░██        
+  ░██   ░██ ░██   ░██  ░██ ░██    ░██ ░██    ░██ 
+   ░██████   ░█████░██ ░██  ░███████   ░███████  
+```
 # Caloc
-a calculator, made for studying interpreter
+## a calculator, made for studying interpreter
+by draconic
