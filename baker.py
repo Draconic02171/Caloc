@@ -5,7 +5,7 @@ def BakeTokens(source):
     BakedToken = []
     numberBuffer = ""
 
-    symbol = {"+": 1, "-": 1, "*": 2, "/": 2, "(": 3, ")": 3}
+    symbol = {"+": 1, "-": 1, "*": 2, "/": 2, "%": 2, "(": 3, ")": 3}
 
     for i in range(len(source)):
         if source[i].isdigit():
@@ -15,7 +15,11 @@ def BakeTokens(source):
                 numberBuffer = ""
 
         elif (
-            source[i] == "+" or source[i] == "-" or source[i] == "*" or source[i] == "/"
+            source[i] == "+"
+            or source[i] == "-"
+            or source[i] == "*"
+            or source[i] == "/"
+            or source[i] == "%"
         ):
             if len(numberBuffer) > 0:
                 BakedToken.append({"type": "number", "value": float(numberBuffer)})

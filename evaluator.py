@@ -10,6 +10,8 @@ def Solve(sourceAST):
         return Evaluate(sourceAST["left"]) * Evaluate(sourceAST["right"])
     elif sourceAST["operator"] == "/":
         return Evaluate(sourceAST["left"]) / Evaluate(sourceAST["right"])
+    elif sourceAST["operator"] == "%":
+        return Evaluate(sourceAST["left"]) % Evaluate(sourceAST["right"])
     else:
         error(f"unknown operand : {sourceAST}")
         return None
